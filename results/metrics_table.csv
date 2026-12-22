@@ -1,0 +1,5 @@
+Model,Params(M),Time(min),Accuracy,F1(macro)
+DistilBERT,66,3.53,0.905,0.905
+BERT,110,6.59,0.9219,0.9221
+RoBERTa,125,6.87,0.9144,0.9141
+ELECTRA,14,2.08,0.8969,0.8968

@@ -1,0 +1,29 @@
+# PyTorch with CUDA 12.4 (RTX 40-series, driver >= 525)
+# torch >= 2.6.0 required — fixes CVE-2025-32434 (torch.load vulnerability)
+# cu124 is used because 2.6+ wheels are more stable than cu121 for this version
+--index-url https://download.pytorch.org/whl/cu124
+--extra-index-url https://pypi.org/simple
+
+torch>=2.6.0
+torchvision>=0.21.0
+torchaudio>=2.6.0
+
+# HuggingFace stack
+transformers>=4.40.0
+datasets>=2.19.0
+evaluate>=0.4.0
+accelerate>=0.29.0
+
+# ML / analysis
+scikit-learn>=1.4.0
+numpy>=1.26.0
+pandas>=2.2.0
+
+# Visualization
+matplotlib>=3.8.0
+seaborn>=0.13.0
+
+# Jupyter
+jupyterlab>=4.2.0
+ipykernel>=6.29.0
+ipywidgets>=8.1.0

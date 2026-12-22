@@ -1,0 +1,3 @@
+split,total,World,Sports,Business,Sci/Tech
+train,8000,2000,2000,2000,2000
+test,1600,400,400,400,400
